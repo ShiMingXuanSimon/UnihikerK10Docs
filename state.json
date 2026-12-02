@@ -32,9 +32,9 @@
     },
     "/wiki/k10/jianjie": {
       "slug": "jianjie",
-      "bodyHash": "e2dcc51c7e30cd6c82c34dd71e85e1ff2e42da77",
+      "bodyHash": "5e6c7f8235049578806ad8ea229c07edbd9640d7",
       "title": "1.1 硬件和参数介绍",
-      "fetchedAt": "2026-11-20T10:33:16.607Z"
+      "fetchedAt": "2026-12-02T14:47:04.835Z"
     },
     "/wiki/k10/default-program": {
       "slug": "default-program",
@@ -44,9 +44,9 @@
     },
     "/wiki/k10/offline-work": {
       "slug": "offline-work",
-      "bodyHash": "edc0ea75abbf169ed3c9a4261316c5cc682baae0",
+      "bodyHash": "8baf28f7e615c000755e1269d287352a3f58e9ed",
       "title": "1.3 脱机工作和供电",
-      "fetchedAt": "2026-11-20T10:33:17.851Z"
+      "fetchedAt": "2026-12-02T14:47:06.377Z"
     },
     "/wiki/k10/TFcard": {
       "slug": "TFcard",

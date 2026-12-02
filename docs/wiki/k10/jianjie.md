@@ -2,7 +2,7 @@
 title: "1.1 硬件和参数介绍"
 source: "https://www.unihiker.com.cn/wiki/k10/jianjie"
 sourceTitle: "行空板K10官方文档 - 硬件介绍"
-updated: "2026-11-20"
+updated: "2026-12-02"
 ---
 
 # 1.1 硬件和参数介绍
@@ -241,7 +241,7 @@ WS2812 RGB灯
 
 Type-C 5V 供电&烧录接口
 
-2Pin PH2.0电池供电接口 3.0-4.2V
+2Pin PH2.0电池供电接口 3.0-4.5V
 
 3Pin PH2.0全功能IO接口 x 2
 
