@@ -23,7 +23,10 @@ export default defineConfig(async () => {
         '/wiki/k10/': sidebarK10
       },
       outline: { level: [2, 3] },
-      search: { provider: 'local' }
+      search: { provider: 'local' },
+      socialLinks: [
+        { icon: 'github', link: 'https://github.com/ShiMingXuanSimon/UnihikerK10Docs' }
+      ]
     }
   }
 })
