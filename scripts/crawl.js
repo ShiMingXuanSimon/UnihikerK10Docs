@@ -36,6 +36,115 @@ td.addRule('fencedCode', {
   }
 })
 
+td.addRule('table', {
+  filter: (node) => node.nodeName === 'TABLE',
+  replacement: (_content, node) => {
+    // 只收集本表直接所属的 tr（thead/tbody/tfoot 下），不误收嵌套表格的行
+    const rows = []
+    const collect = (parent) => {
+      for (const child of Array.from(parent.childNodes)) {
+        if (child.nodeType !== 1) continue
+        const tag = child.nodeName
+        if (tag === 'TR') rows.push(child)
+        else if (tag === 'THEAD' || tag === 'TBODY' || tag === 'TFOOT') collect(child)
+      }
+    }
+    collect(node)
+    if (!rows.length) return ''
+
+    // 单元格内容复用 Turndown 自己转（保留加粗/链接/行内代码等），再把换行压成 <br>、转义竖线
+    const cellText = (cell) => {
+      const md = td.turndown(cell.innerHTML || '')
+      return md.replace(/\r?\n+/g, '<br>').replace(/\|/g, '\\|').trim()
+    }
+
+    const alignOf = (cell) => {
+      let a = (cell.getAttribute('align') || '').toLowerCase()
+      if (!a) {
+        const m = (cell.getAttribute('style') || '').toLowerCase().match(/text-align\s*:\s*(left|right|center)/)
+        if (m) a = m[1]
+      }
+      return a === 'left' ? ':---' : a === 'right' ? '---:' : a === 'center' ? ':---:' : '---'
+    }
+
+    const grid = []          // 每行: [{ col, text, align? }]
+    const active = new Map() // col -> { remaining, text }  跨行合并(rowspan)追踪
+    let maxCols = 0
+
+    for (const rowEl of rows) {
+      const cells = Array.from(rowEl.childNodes).filter(
+        (n) => n.nodeType === 1 && (n.nodeName === 'TD' || n.nodeName === 'TH')
+      )
+      const row = []
+      const used = new Set()
+      let col = 0
+
+      const emitContinuation = (c) => {
+        const a = active.get(c)
+        if (!a || a.remaining <= 0) return false
+        row.push({ col: c, text: a.text })
+        used.add(c)
+        a.remaining -= 1
+        if (a.remaining === 0) active.delete(c)
+        return true
+      }
+
+      const place = (cell) => {
+        const text = cellText(cell)
+        const colspan = Math.max(1, parseInt(cell.getAttribute('colspan') || '1', 10) || 1)
+        const rowspan = Math.max(1, parseInt(cell.getAttribute('rowspan') || '1', 10) || 1)
+        const align = alignOf(cell)
+
+        // 找一段连续空闲列：跳过已占用列，先把 rowspan 延续单元格落位
+        for (;;) {
+          while (used.has(col)) col++
+          let conflict = false
+          for (let i = 0; i < colspan; i++) {
+            const c = col + i
+            if (used.has(c) || (active.has(c) && active.get(c).remaining > 0)) { conflict = true; break }
+          }
+          if (!conflict) break
+          if (!emitContinuation(col)) col++
+        }
+
+        for (let i = 0; i < colspan; i++) {
+          const c = col + i
+          row.push({ col: c, text, align })
+          used.add(c)
+          if (rowspan > 1) active.set(c, { remaining: rowspan - 1, text })
+        }
+        col += colspan
+      }
+
+      for (const cell of cells) place(cell)
+      // 行尾补上还没落位的 rowspan 延续单元格
+      for (const c of Array.from(active.keys()).sort((a, b) => a - b)) {
+        if (!used.has(c)) emitContinuation(c)
+      }
+
+      grid.push(row)
+      for (const p of row) maxCols = Math.max(maxCols, p.col + 1)
+    }
+
+    const toRow = (row) => {
+      const arr = new Array(maxCols).fill({ text: '', align: '---' })
+      for (const p of row) arr[p.col] = { text: p.text, align: p.align || '---' }
+      return arr
+    }
+
+    const header = toRow(grid[0])
+    const lines = [
+      '| ' + header.map((c) => c.text).join(' | ') + ' |',
+      '| ' + header.map((c) => c.align).join(' | ') + ' |'
+    ]
+    for (let i = 1; i < grid.length; i++) {
+      lines.push('| ' + toRow(grid[i]).map((c) => c.text).join(' | ') + ' |')
+    }
+    return '\n\n' + lines.join('\n') + '\n\n'
+  }
+})
+
+
 function sha1(s) { return crypto.createHash('sha1').update(s).digest('hex') }
 
 function rewriteLink(raw, pageUrl, slugSet) {
