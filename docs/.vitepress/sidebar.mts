@@ -173,5 +173,77 @@ export const sidebarK10 = [
         "link": "/wiki/k10/AI_project"
       }
     ]
+  },
+  {
+    "text": "MicroPython API汇总（非官方）",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "K10 MicroPython 快速入门与导入方式",
+        "link": "/wiki/k10/extra/micropython/1get-started"
+      },
+      {
+        "text": "K10 MicroPython 屏幕显示 Screen 使用指南",
+        "link": "/wiki/k10/extra/micropython/2screen"
+      },
+      {
+        "text": "K10 MicroPython RGB 灯与板载灯",
+        "link": "/wiki/k10/extra/micropython/3rgb"
+      },
+      {
+        "text": "K10 MicroPython 传感器、按键与引脚",
+        "link": "/wiki/k10/extra/micropython/4sensors"
+      },
+      {
+        "text": "K10 MicroPython 麦克风与扬声器",
+        "link": "/wiki/k10/extra/micropython/5audio"
+      },
+      {
+        "text": "K10 MicroPython Wi-Fi、MQTT 与 BLE 蓝牙",
+        "link": "/wiki/k10/extra/micropython/6wifi-mqtt-ble"
+      },
+      {
+        "text": "K10 MicroPython 摄像头、AI 识别与语音识别",
+        "link": "/wiki/k10/extra/micropython/7camera-ai-asr"
+      },
+      {
+        "text": "K10 MicroPython SD 卡、文件、base64、舵机与实验盒",
+        "link": "/wiki/k10/extra/micropython/8storage-servo-box"
+      }
+    ]
+  },
+  {
+    "text": "上传模式 c++ API汇总（非官方）",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "行空板 K10 上传模式快速开始",
+        "link": "/wiki/k10/extra/cpp/1quick-start"
+      },
+      {
+        "text": "屏幕、画布和 RGB 灯",
+        "link": "/wiki/k10/extra/cpp/2screen-rgb"
+      },
+      {
+        "text": "按键、温湿度、光照、加速度和姿态",
+        "link": "/wiki/k10/extra/cpp/3sensors"
+      },
+      {
+        "text": "音乐、TF 卡音频和录音",
+        "link": "/wiki/k10/extra/cpp/4audio"
+      },
+      {
+        "text": "摄像头、拍照和 AI 视觉",
+        "link": "/wiki/k10/extra/cpp/5camera-ai"
+      },
+      {
+        "text": "语音识别和语音合成",
+        "link": "/wiki/k10/extra/cpp/6asr"
+      },
+      {
+        "text": "GPIO、PWM、串口、系统信息和常见问题",
+        "link": "/wiki/k10/extra/cpp/7gpio-system"
+      }
+    ]
   }
 ]

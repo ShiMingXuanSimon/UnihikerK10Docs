@@ -2,7 +2,7 @@
 title: "ESP CLAW使用教程"
 source: "https://www.unihiker.com.cn/wiki/k10/esp_claw"
 sourceTitle: "ESP Claw使用教程"
-updated: "2026-11-20"
+updated: "2026-12-21"
 ---
 
 # ESP CLAW使用教程
@@ -41,35 +41,12 @@ updated: "2026-11-20"
 -   LLM提供商：我选择了DeepSeek作为供应商。如果您有Qwen，OpenAI，Claude的API，也可自行更改。（OpenAI以及Claude可能需要特殊网络环境）
 -   即时通讯：配置需要连接到的聊天软件：目前支持 Telegram、QQ Bot（OpenClaw）、飞书与微信 ClawBot 等，可同时填写多个。
 
-即时通讯软件
-
-配置项
-
-帮助文档
-
-Telegram
-
-Bot Token
-
-[Telegram Bot文档](https://core.telegram.org/bots#6-create-a-token "Telegram Bot文档")
-
-QQ Bot
-
-ID 和 Secret
-
-[QQ Bot网站](https://q.qq.com/qqbot/openclaw/login.html?redirect_url=https%3A%2F%2Fq.qq.com%2Fqqbot%2Fopenclaw%2F "QQ Bot网站")
-
-飞书
-
-App ID 和 Secret
-
-[飞书文档](https://www.feishu.cn/content/article/7602519239445974205 "飞书文档")
-
-微信 ClawBot
-
-扫码自动配置
-
-无，扫码即可
+| 即时通讯软件 | 配置项 | 帮助文档 |
+| --- | --- | --- |
+| Telegram | Bot Token | [Telegram Bot文档](https://core.telegram.org/bots#6-create-a-token "Telegram Bot文档") |
+| QQ Bot | ID 和 Secret | [QQ Bot网站](https://q.qq.com/qqbot/openclaw/login.html?redirect_url=https%3A%2F%2Fq.qq.com%2Fqqbot%2Fopenclaw%2F "QQ Bot网站") |
+| 飞书 | App ID 和 Secret | [飞书文档](https://www.feishu.cn/content/article/7602519239445974205 "飞书文档") |
+| 微信 ClawBot | 扫码自动配置 | 无，扫码即可 |
 
 -   配置搜索引擎：  
     配置搜索引擎后，ESP-Claw 才能通过网络检索获取最新信息。查询天气也依赖搜索引擎支持。  
@@ -112,35 +89,12 @@ App ID 和 Secret
 -   LLM提供商：我选择了DeepSeek作为供应商。如果您有Qwen，OpenAI，Claude的API，也可自行更改。（OpenAI以及Claude可能需要特殊网络环境）
 -   即时通讯：配置需要连接到的聊天软件：目前支持 Telegram、QQ Bot（OpenClaw）、飞书与微信 ClawBot 等，可同时填写多个。
 
-即时通讯软件
-
-配置项
-
-帮助文档
-
-Telegram
-
-Bot Token
-
-[Telegram Bot文档](https://core.telegram.org/bots#6-create-a-token "Telegram Bot文档")
-
-QQ Bot
-
-ID 和 Secret
-
-[QQ Bot网站](https://q.qq.com/qqbot/openclaw/login.html?redirect_url=https%3A%2F%2Fq.qq.com%2Fqqbot%2Fopenclaw%2F "QQ Bot网站")
-
-飞书
-
-App ID 和 Secret
-
-[飞书文档](https://www.feishu.cn/content/article/7602519239445974205 "飞书文档")
-
-微信 ClawBot
-
-扫码自动配置
-
-无，扫码即可
+| 即时通讯软件 | 配置项 | 帮助文档 |
+| --- | --- | --- |
+| Telegram | Bot Token | [Telegram Bot文档](https://core.telegram.org/bots#6-create-a-token "Telegram Bot文档") |
+| QQ Bot | ID 和 Secret | [QQ Bot网站](https://q.qq.com/qqbot/openclaw/login.html?redirect_url=https%3A%2F%2Fq.qq.com%2Fqqbot%2Fopenclaw%2F "QQ Bot网站") |
+| 飞书 | App ID 和 Secret | [飞书文档](https://www.feishu.cn/content/article/7602519239445974205 "飞书文档") |
+| 微信 ClawBot | 扫码自动配置 | 无，扫码即可 |
 
 -   配置搜索引擎：  
     配置搜索引擎后，ESP-Claw 才能通过网络检索获取最新信息。查询天气也依赖搜索引擎支持。  

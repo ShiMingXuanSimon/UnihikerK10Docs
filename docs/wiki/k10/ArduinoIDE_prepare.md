@@ -2,7 +2,7 @@
 title: "Arduino IDE编程准备"
 source: "https://www.unihiker.com.cn/wiki/k10/ArduinoIDE_prepare"
 sourceTitle: "Arduino IDE 编程准备"
-updated: "2026-11-20"
+updated: "2026-12-21"
 ---
 
 # Arduino IDE编程准备
@@ -16,11 +16,9 @@ Arduino集成开发环境（IDE）是一款用于编程、编译和将代码上�
 
 ### **下载Arduino IDE**
 
-**下载**
-
-**从Arduino IDE 官网下载**
-
-[Arduino IDE](https://www.arduino.cc/en/software/)
+| **下载** |  |
+| --- | --- |
+| **从Arduino IDE 官网下载** | [Arduino IDE](https://www.arduino.cc/en/software/) |
 
 ### **安装 Arduino IDE BSP**
 

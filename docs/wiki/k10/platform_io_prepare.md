@@ -2,7 +2,7 @@
 title: "Platform IO编程准备"
 source: "https://www.unihiker.com.cn/wiki/k10/platform_io_prepare"
 sourceTitle: "PlatformIO编程准备"
-updated: "2026-11-20"
+updated: "2026-12-21"
 ---
 
 # Platform IO编程准备
@@ -19,15 +19,10 @@ PlatformIO 是一款面向嵌入式系统工程师及为嵌入式产品编写应
 Platform IO 通常通过代码编辑器/IDE（如 VSCode 或 CLion）进行安装。本教程将介绍如何在这两个软件中配置 Platform IO。  
 若您使用其他 IDE或代码编辑器，请查看Platform IO官方的 [IDE支持文档](https://docs.platformio.org/en/latest/integration/ide/index.html) 来了解如何在您的IDE中进行配置
 
-**下载**
-
-**VSCode**
-
-[Download](https://code.visualstudio.com/Download)
-
-**CLion**
-
-[Download](https://www.jetbrains.com/clion/)
+| **下载** |  |
+| --- | --- |
+| **VSCode** | [Download](https://code.visualstudio.com/Download) |
+| **CLion** | [Download](https://www.jetbrains.com/clion/) |
 
 ## **安装Platform IO 扩展/插件**
 

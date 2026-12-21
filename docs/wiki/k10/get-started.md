@@ -2,7 +2,7 @@
 title: "快速使用教程(学习指南)"
 source: "https://www.unihiker.com.cn/wiki/k10/get-started"
 sourceTitle: "行空板K10官方文档-快速上手教程 "
-updated: "2026-11-20"
+updated: "2026-12-21"
 ---
 
 # 快速使用教程(学习指南)
@@ -85,55 +85,12 @@ updated: "2026-11-20"
 作为基于MCU的开发板，行空板 K10兼容以下主流编程平台。  
 请参照各编程平台的系统要求，选择相应的编程软件。
 
-**Platform**
-
-Platform version requirements
-
-Windows
-
-MacOS
-
-GNU Linux
-
-**[Mind+](/wiki/k10/mindplus-ready)**
-
-V1.8.1 RC1.0
-
-✅
-
-❌️
-
-❌️
-
-**[Arduino IDE](/wiki/k10/ArduinoIDE_prepare)**
-
-All version
-
-✅
-
-✅
-
-✅
-
-**[Platform IO](/wiki/k10/platform_io_prepare)**
-
-All version
-
-✅
-
-✅
-
-✅
-
-**[MicroPython](/wiki/k10/micropython_unihiker_k10)**
-
-All version
-
-✅
-
-✅
-
-✅
+| **Platform** | Platform version requirements | Windows | MacOS | GNU Linux |
+| --- | --- | --- | --- | --- |
+| **[Mind+](/wiki/k10/mindplus-ready)** | V1.8.1 RC1.0 | ✅ | ❌️ | ❌️ |
+| **[Arduino IDE](/wiki/k10/ArduinoIDE_prepare)** | All version | ✅ | ✅ | ✅ |
+| **[Platform IO](/wiki/k10/platform_io_prepare)** | All version | ✅ | ✅ | ✅ |
+| **[MicroPython](/wiki/k10/micropython_unihiker_k10)** | All version | ✅ | ✅ | ✅ |
 
 ## 遇到问题怎么办
 

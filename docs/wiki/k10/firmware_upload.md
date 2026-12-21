@@ -2,7 +2,7 @@
 title: "1.8 固件烧录"
 source: "https://www.unihiker.com.cn/wiki/k10/firmware_upload"
 sourceTitle: "行空板K10 官方固件烧录"
-updated: "2026-11-20"
+updated: "2026-12-21"
 ---
 
 # 1.8 固件烧录
@@ -14,45 +14,12 @@ Mind+ V2 micropython积木模式或代码模式 提供了版本固件烧录功�
 目前提供的固件种类对应者4种用途：SD虚拟读卡器模式、电脑摄像头模式、二维码程序传输模式、micropython编程模式。  
 功能固件介绍见下表：
 
-名称
-
-功能介绍
-
-固件名称
-
-固件位置
-
-SD虚拟读卡器模式
-
-当K10插入SD卡时，该固件用于将K10当作读卡器，快速对SD卡完成读写操作。
-
-usb\_msv\_SD
-
-micropython积木模式
-
-电脑摄像头模式
-
-将行空板K10当作USB摄像头使用
-
-usb\_webcam\_all / usb\_webcam\_jpeg
-
-micropython积木模式
-
-二维码程序传输模式
-
-通过扫描二维码，快速给行空板K10传输程序
-
-mpy\_qrcode
-
-micropython积木模式或代码模式
-
-micropython编程模式
-
-最传统的编程模式，仅支持使用USB有线连接方式编写Micropython程序并上传给行空板K10运行
-
-default（初始固件）、其他为同类不同的固件版本（建议使用最新版0.9.8）
-
-micropython积木模式或代码模式
+| 名称 | 功能介绍 | 固件名称 | 固件位置 |
+| --- | --- | --- | --- |
+| SD虚拟读卡器模式 | 当K10插入SD卡时，该固件用于将K10当作读卡器，快速对SD卡完成读写操作。 | usb\_msv\_SD | micropython积木模式 |
+| 电脑摄像头模式 | 将行空板K10当作USB摄像头使用 | usb\_webcam\_all / usb\_webcam\_jpeg | micropython积木模式 |
+| 二维码程序传输模式 | 通过扫描二维码，快速给行空板K10传输程序 | mpy\_qrcode | micropython积木模式或代码模式 |
+| micropython编程模式 | 最传统的编程模式，仅支持使用USB有线连接方式编写Micropython程序并上传给行空板K10运行 | default（初始固件）、其他为同类不同的固件版本（建议使用最新版0.9.8） | micropython积木模式或代码模式 |
 
 Mind+ 烧录菜单：选择对应功能固件  
 ![](/images/k10/741625409e7d09ab.png)
@@ -117,23 +84,10 @@ Mind+ 烧录菜单：选择对应功能固件
 
 将行空板K10 外接摄像头功能有两种固件，分别采用 YUV 原始数据传输和 JPEG 压缩传输。
 
-固件名称
-
-传输方式
-
-功能区别
-
-usb\_webcam\_all
-
-YUV 原始数据
-
-传输画面清晰度高（传输延时大约1秒），但是传输会较为卡顿
-
-usb\_webcam\_jpeg
-
-JPEG 压缩数据
-
-传输图像较为流畅（传输延时大约0.8秒），但清晰度较低
+| 固件名称 | 传输方式 | 功能区别 |
+| --- | --- | --- |
+| usb\_webcam\_all | YUV 原始数据 | 传输画面清晰度高（传输延时大约1秒），但是传输会较为卡顿 |
+| usb\_webcam\_jpeg | JPEG 压缩数据 | 传输图像较为流畅（传输延时大约0.8秒），但清晰度较低 |
 
 ### 使用方法
 

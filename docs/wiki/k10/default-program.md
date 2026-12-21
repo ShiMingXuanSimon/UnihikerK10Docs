@@ -2,7 +2,7 @@
 title: "1.2 出厂程序说明"
 source: "https://www.unihiker.com.cn/wiki/k10/default-program"
 sourceTitle: "行空板K10官方文档-出厂程序说明"
-updated: "2026-11-20"
+updated: "2026-12-21"
 ---
 
 # 1.2 出厂程序说明
@@ -13,21 +13,11 @@ updated: "2026-11-20"
 
 -   在以下列表中选择固件源码下载，无特殊需求，尽量选择日期最新的固件下载
 
-固件
-
-说明
-
-[UNIHIKER K10-UserProgram-CN-260810.zip](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/0efc9f65acd258b02cb07490eaf8ce84.zip "UNIHIKER K10-UserProgram-CN-260810.zip")
-
-解决了部分显示bug
-
-[UNIHIKER K10-UserProgram-CN-241202.zip](https://img.dfrobot.com.cn/wikicn/5cabf4771804207b131ae8cb/1445b052ca716390e2cb305e23b38761.zip "UNIHIKER K10-UserProgram-CN-241202.zip")
-
-优化了显示效果
-
-[UNIHIKER K10-UserProgram-241015.zip](https://img.dfrobot.com.cn/wikicn/5cabf4771804207b131ae8cb/91b282cf98ece4dd72cbdb1cdd28c777.zip)
-
-初版固件
+| 固件 | 说明 |
+| --- | --- |
+| [UNIHIKER K10-UserProgram-CN-260810.zip](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/0efc9f65acd258b02cb07490eaf8ce84.zip "UNIHIKER K10-UserProgram-CN-260810.zip") | 解决了部分显示bug |
+| [UNIHIKER K10-UserProgram-CN-241202.zip](https://img.dfrobot.com.cn/wikicn/5cabf4771804207b131ae8cb/1445b052ca716390e2cb305e23b38761.zip "UNIHIKER K10-UserProgram-CN-241202.zip") | 优化了显示效果 |
+| [UNIHIKER K10-UserProgram-241015.zip](https://img.dfrobot.com.cn/wikicn/5cabf4771804207b131ae8cb/91b282cf98ece4dd72cbdb1cdd28c777.zip) | 初版固件 |
 
 -   下载完成后使用记事本/VSCode等软件打开，复制全部内容
 -   粘贴到Mind+的手动编程区域

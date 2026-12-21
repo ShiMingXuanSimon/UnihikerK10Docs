@@ -2,7 +2,7 @@
 title: "小智AI使用教程"
 source: "https://www.unihiker.com.cn/wiki/k10/xiaozhi_ai"
 sourceTitle: "小智AI使用教程"
-updated: "2026-11-20"
+updated: "2026-12-21"
 ---
 
 # 小智AI使用教程
@@ -30,41 +30,14 @@ Windows PC \* 1（推荐Windows10/11）
 
 ### 固件下载
 
-**固件版本**
-
-**功能介绍**
-
-[xiaozhi-unihikerk10-2.1.0-CNver.zip](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/e36c9c0b4c5593b699315e226bc2f427.zip "xiaozhi-unihikerk10-2.1.0-CNver.zip")
-
-2.1.0版本  
-\- 支持自定义唤醒词和界面
-
-[xiaozhi-1.8.5-unihikerk10-CNver.zip](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/4853000de61add90ce1b0fae791fd359.zip "xiaozhi-1.8.5-unihikerk10-CNver.zip")
-
-1.8.5版本原始对话界面  
-\- 优化运行速度和识别效果
-
-[xiaozhi-1.7.5-unihikerk10-CNver.zip](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/48992e9c877ef03f6d4dd363169d4296.zip "xiaozhi-1.7.5-unihikerk10-CNver.zip")
-
-1.7.5版本支持微信对话界面中预览摄像头拍摄的画面  
-\- 支持语音控制板载LED灯显示任何颜色，如“帮我把所有灯设置为蓝色”，“帮我把第一个灯设置为黄色”
-
-[xiaozhi-1.6.6b-unihikerk10-CNver](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/e559d3b37a6eba4be4b3e9dd8292c503.zip "xiaozhi-1.6.6b-unihikerk10-CNver.zip")
-
-1.6.6版本中文界面，微信聊天框  
-\- 支持视觉识别功能，可以通过“帮我拍张照片”，“你看到了什么”等语音命令开启。  
-\- 可在屏幕观察到摄像头拍摄画面
-
-[xiaozhi-1.6.6-unihikerk10-CNver](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/0a7c0e805097b51fa001016f4c608c42.zip "xiaozhi-1.6.6-unihikerk10-CNver.zip")
-
-1.6.6版本中文界面，非微信聊天框  
-\- 支持视觉识别功能，可以通过“帮我拍张照片”，“你看到了什么”等语音命令开启。  
-\- 无法在屏幕观察到摄像头拍摄画面
-
-[xiaozhi-1.6.2-unihikerk10-CNver](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/66615f33e0d36e320642e45c8f23e930.zip "xiaozhi-1.6.2-unihikerk10-CNver.zip")
-
-1.6.2版本中文界面，微信聊天框样式  
-\-更新WiFi组件版本，并从OTA接口读取WebSocket服务器
+| **固件版本** | **功能介绍** |
+| --- | --- |
+| [xiaozhi-unihikerk10-2.1.0-CNver.zip](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/e36c9c0b4c5593b699315e226bc2f427.zip "xiaozhi-unihikerk10-2.1.0-CNver.zip") | 2.1.0版本  <br>\- 支持自定义唤醒词和界面 |
+| [xiaozhi-1.8.5-unihikerk10-CNver.zip](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/4853000de61add90ce1b0fae791fd359.zip "xiaozhi-1.8.5-unihikerk10-CNver.zip") | 1.8.5版本原始对话界面  <br>\- 优化运行速度和识别效果 |
+| [xiaozhi-1.7.5-unihikerk10-CNver.zip](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/48992e9c877ef03f6d4dd363169d4296.zip "xiaozhi-1.7.5-unihikerk10-CNver.zip") | 1.7.5版本支持微信对话界面中预览摄像头拍摄的画面  <br>\- 支持语音控制板载LED灯显示任何颜色，如“帮我把所有灯设置为蓝色”，“帮我把第一个灯设置为黄色” |
+| [xiaozhi-1.6.6b-unihikerk10-CNver](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/e559d3b37a6eba4be4b3e9dd8292c503.zip "xiaozhi-1.6.6b-unihikerk10-CNver.zip") | 1.6.6版本中文界面，微信聊天框  <br>\- 支持视觉识别功能，可以通过“帮我拍张照片”，“你看到了什么”等语音命令开启。  <br>\- 可在屏幕观察到摄像头拍摄画面 |
+| [xiaozhi-1.6.6-unihikerk10-CNver](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/0a7c0e805097b51fa001016f4c608c42.zip "xiaozhi-1.6.6-unihikerk10-CNver.zip") | 1.6.6版本中文界面，非微信聊天框  <br>\- 支持视觉识别功能，可以通过“帮我拍张照片”，“你看到了什么”等语音命令开启。  <br>\- 无法在屏幕观察到摄像头拍摄画面 |
+| [xiaozhi-1.6.2-unihikerk10-CNver](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/66615f33e0d36e320642e45c8f23e930.zip "xiaozhi-1.6.2-unihikerk10-CNver.zip") | 1.6.2版本中文界面，微信聊天框样式  <br>\-更新WiFi组件版本，并从OTA接口读取WebSocket服务器 |
 
 ## 烧录教程
 

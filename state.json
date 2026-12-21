@@ -8,9 +8,9 @@
     },
     "/wiki/k10/get-started": {
       "slug": "get-started",
-      "bodyHash": "4a5a783a9172a0dce8adb9aa2e2e4bc99506d83e",
+      "bodyHash": "4c96fb6e98989815031d2dec42eac6a4a01f3f4b",
       "title": "快速使用教程(学习指南)",
-      "fetchedAt": "2026-11-20T10:33:13.953Z"
+      "fetchedAt": "2026-12-21T05:21:43.375Z"
     },
     "/wiki/k10/FAQ": {
       "slug": "FAQ",
@@ -20,27 +20,27 @@
     },
     "/wiki/k10/xiaozhi_ai": {
       "slug": "xiaozhi_ai",
-      "bodyHash": "6c278138a52a3adec258ded2d5a3ebd541662c2b",
+      "bodyHash": "60b3635fe57a9fbefe1a7b5e4377a72d46d06128",
       "title": "小智AI使用教程",
-      "fetchedAt": "2026-11-20T10:33:15.280Z"
+      "fetchedAt": "2026-12-21T05:21:44.766Z"
     },
     "/wiki/k10/esp_claw": {
       "slug": "esp_claw",
-      "bodyHash": "f8782cbca3f843f6c76098ab67847d4f298139d0",
+      "bodyHash": "8fb503ae6b406f4d2cbaa4c5c95a0ed4ed015b29",
       "title": "ESP CLAW使用教程",
-      "fetchedAt": "2026-11-20T13:18:11.191Z"
+      "fetchedAt": "2026-12-21T05:21:45.456Z"
     },
     "/wiki/k10/jianjie": {
       "slug": "jianjie",
-      "bodyHash": "5e6c7f8235049578806ad8ea229c07edbd9640d7",
+      "bodyHash": "b8291bd664878fff322c49a226adb3fe52dbad01",
       "title": "1.1 硬件和参数介绍",
-      "fetchedAt": "2026-12-02T14:47:04.835Z"
+      "fetchedAt": "2026-12-21T05:21:46.141Z"
     },
     "/wiki/k10/default-program": {
       "slug": "default-program",
-      "bodyHash": "a0c7704a2c60842d14a4050bfb079846286229cb",
+      "bodyHash": "e36cabea440e10337200170417f835975d2790ea",
       "title": "1.2 出厂程序说明",
-      "fetchedAt": "2026-11-20T10:33:17.232Z"
+      "fetchedAt": "2026-12-21T05:21:46.830Z"
     },
     "/wiki/k10/offline-work": {
       "slug": "offline-work",
@@ -62,9 +62,9 @@
     },
     "/wiki/k10/compatibility2": {
       "slug": "compatibility2",
-      "bodyHash": "e0456fcf9930057545482ca10399190817512516",
+      "bodyHash": "d65a76e594a00c5da9d5dbf36e2e5ee3177a2245",
       "title": "1.6 传感器兼容性说明",
-      "fetchedAt": "2026-11-20T10:33:19.805Z"
+      "fetchedAt": "2026-12-21T05:21:49.474Z"
     },
     "/wiki/k10/download": {
       "slug": "download",
@@ -74,9 +74,9 @@
     },
     "/wiki/k10/firmware_upload": {
       "slug": "firmware_upload",
-      "bodyHash": "926460475810c1c0ce0313b9fb54e945a6820090",
+      "bodyHash": "484a5aa8322e0e3cb9980e2f812c3d7da101c69e",
       "title": "1.8 固件烧录",
-      "fetchedAt": "2026-11-20T10:33:21.124Z"
+      "fetchedAt": "2026-12-21T05:21:50.837Z"
     },
     "/wiki/k10/mindplus-ready": {
       "slug": "mindplus-ready",
@@ -86,45 +86,45 @@
     },
     "/wiki/k10/mindplus-screen": {
       "slug": "mindplus-screen",
-      "bodyHash": "e898b0e786759078a5d3bb31ccd3c79f24afa055",
+      "bodyHash": "b5afedb7c145a000baddfa9a9048ebf170579f87",
       "title": "2.1 屏幕显示积木",
-      "fetchedAt": "2026-11-20T10:33:22.433Z"
+      "fetchedAt": "2026-12-21T05:21:52.242Z"
     },
     "/wiki/k10/mindplus-sensor": {
       "slug": "mindplus-sensor",
-      "bodyHash": "d1a13f0abafbe997cc7b9eede95fee0f5a19d0bc",
+      "bodyHash": "63e808cf636dcac04cc7f8001ea1a656b36da099",
       "title": "2.2 板载传感器积木",
-      "fetchedAt": "2026-11-20T10:33:23.080Z"
+      "fetchedAt": "2026-12-21T05:21:52.904Z"
     },
     "/wiki/k10/mindplus-led": {
       "slug": "mindplus-led",
-      "bodyHash": "52107250f45161f422f74ed7049fc898e75248e3",
+      "bodyHash": "b3225797de6eac1be285b4ee150f1f8c054aab08",
       "title": "2.3 LED控制积木",
-      "fetchedAt": "2026-11-20T10:33:23.717Z"
+      "fetchedAt": "2026-12-21T05:21:53.543Z"
     },
     "/wiki/k10/mindplus-audio": {
       "slug": "mindplus-audio",
-      "bodyHash": "7f9cfe71339a0268c865eb4de850fc964ef3ef32",
+      "bodyHash": "98c67d000a22e188c15dab87ab668decbf265ed5",
       "title": "2.4 音频录放积木",
-      "fetchedAt": "2026-11-20T10:33:24.355Z"
+      "fetchedAt": "2026-12-21T05:21:54.185Z"
     },
     "/wiki/k10/mindplus-ai": {
       "slug": "mindplus-ai",
-      "bodyHash": "10bea8b33bac0b8e1a0b5eaaf855a0bb4a87b42c",
+      "bodyHash": "932a22a69a979edae8bdfbdbb1d96f03dd6212e8",
       "title": "2.5 人工智能积木",
-      "fetchedAt": "2026-11-20T10:33:25.033Z"
+      "fetchedAt": "2026-12-21T05:21:54.892Z"
     },
     "/wiki/k10/mindplus_uart": {
       "slug": "mindplus_uart",
-      "bodyHash": "8d1270a209bec2b262284073be9265bdb6a3dfa8",
+      "bodyHash": "7756e5f3e590ea595fd45690f45ad8c7e16a6232",
       "title": "2.6 串口操作积木",
-      "fetchedAt": "2026-11-20T10:33:25.693Z"
+      "fetchedAt": "2026-12-21T05:21:55.576Z"
     },
     "/wiki/k10/mindplus_pin": {
       "slug": "mindplus_pin",
-      "bodyHash": "af63449af66429c9c2a8601486e02b8161d56baf",
+      "bodyHash": "0bb9c4c54f455e3538fc018b6cc2672195b63e37",
       "title": "2.7 引脚操作积木",
-      "fetchedAt": "2026-11-20T10:33:26.339Z"
+      "fetchedAt": "2026-12-21T05:21:56.255Z"
     },
     "/wiki/k10/micropython_block_unihiker_k10": {
       "slug": "micropython_block_unihiker_k10",
@@ -146,15 +146,15 @@
     },
     "/wiki/k10/ArduinoIDE_prepare": {
       "slug": "ArduinoIDE_prepare",
-      "bodyHash": "545f0a6d917f6b4d3eb3cc8b7e658c85b56f0cab",
+      "bodyHash": "fde9e785f0c9695453efcdade37166c6e7586354",
       "title": "Arduino IDE编程准备",
-      "fetchedAt": "2026-11-20T10:33:29.060Z"
+      "fetchedAt": "2026-12-21T05:21:59.060Z"
     },
     "/wiki/k10/platform_io_prepare": {
       "slug": "platform_io_prepare",
-      "bodyHash": "e90dd3f85496b0952f74749782a785243b29518b",
+      "bodyHash": "906094116e99206e52daf2cec5a2242f856823f4",
       "title": "Platform IO编程准备",
-      "fetchedAt": "2026-11-20T10:33:29.720Z"
+      "fetchedAt": "2026-12-21T05:21:59.760Z"
     },
     "/wiki/k10/Arduino_PIO_Example": {
       "slug": "Arduino_PIO_Example",
