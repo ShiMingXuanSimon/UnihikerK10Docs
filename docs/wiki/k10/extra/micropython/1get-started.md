@@ -1,6 +1,6 @@
 ---
 title: "K10 MicroPython 快速入门与导入方式"
-updated: "2026-11-20"
+updated: "2026-12-29"
 custom: true
 ---
 
@@ -75,3 +75,4 @@ rgb.write(0, 255, 0, 0)
 - 先执行 `help('modules')`，确认模块是否存在。
 - 如果 `camera`、`ai`、`asr` 不存在，说明当前固件没有带这些模块。
 - 调试时先不要运行 `main.py`，在干净 REPL 里逐段测试。
+- 用 `machine.Pin` 时，编号是 ESP32 的 GPIO 号，不是 P0/P1 逻辑口号：K10 上 P0=GPIO1、P1=GPIO2，所以 `machine.Pin(1)` 是 P0、`machine.Pin(2)` 是 P1，`machine.Pin(0)` 不是 P1。外接传感器建议优先用 `k10_base.pin(0/1, PinMode)`，详见 `4sensors.md`。
