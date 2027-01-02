@@ -93,3 +93,5 @@ asr.free_asr()
 - AI 和 `Camera` 不能同时初始化摄像头。
 - 语音命令格式、TTS 语言支持与调用顺序需要上板确认。
 - 回调函数里不要写太慢的代码，否则会影响识别。
+- ASR 单独运行后，控制台可能出现大量 `OSError: 259`，来自 `k10_base` 的定时器回调。出现时停程序并硬复位 K10。
+- ASR 运行中不要同时用 `mic.recode_sys()` 录音，会报 `OSError(-261, 'ESP_ERR_NOT_FOUND')`。
